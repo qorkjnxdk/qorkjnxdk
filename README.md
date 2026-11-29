@@ -113,10 +113,6 @@
 ### Listening To
 
 <table>
-<tr><td>01</td><td><a href="https://open.spotify.com/track/6Ec5LeRzkisa5KJtwLfOoW"><img src="https://i.scdn.co/image/ab67616d000048516ed9aef791159496b286179f" width="48" height="48" alt="Album artwork for Am I Dreaming (Metro Boomin &amp; A$AP Rocky, Roisee)" /></a></td><td><a href="https://open.spotify.com/track/6Ec5LeRzkisa5KJtwLfOoW">Am I Dreaming (Metro Boomin &amp; A$AP Rocky, Roisee)</a><br>Metro Boomin, A$AP Rocky, Roisee</td></tr>
-<tr><td>02</td><td><a href="https://open.spotify.com/track/3azJifCSqg9fRij2yKIbWz"><img src="https://i.scdn.co/image/ab67616d000048510c5f23cbf0b1ab7e37d0dc67" width="48" height="48" alt="Album artwork for The Color Violet" /></a></td><td><a href="https://open.spotify.com/track/3azJifCSqg9fRij2yKIbWz">The Color Violet</a><br>Tory Lanez</td></tr>
-<tr><td>03</td><td><a href="https://open.spotify.com/track/5mjYQaktjmjcMKcUIcqz4s"><img src="https://i.scdn.co/image/ab67616d00004851217205b69fbd0277fa4e0504" width="48" height="48" alt="Album artwork for Strangers" /></a></td><td><a href="https://open.spotify.com/track/5mjYQaktjmjcMKcUIcqz4s">Strangers</a><br>Kenya Grace</td></tr>
-<tr><td>04</td><td><a href="https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1"><img src="https://i.scdn.co/image/ab67616d00004851b0e67635ab4a1bc52847cfc2" width="48" height="48" alt="Album artwork for It&#x27;s Beginning to Look a Lot like Christmas" /></a></td><td><a href="https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1">It&#x27;s Beginning to Look a Lot like Christmas</a><br>Michael Bublé</td></tr>
-<tr><td>05</td><td><a href="https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"><img src="https://i.scdn.co/image/ab67616d00004851a1db745e63940bc06985dea5" width="48" height="48" alt="Album artwork for Santa Tell Me" /></a></td><td><a href="https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb">Santa Tell Me</a><br>Ariana Grande</td></tr>
+<tr><td><a href="https://open.spotify.com/track/3v2HEpwVgra20Iy6kZ9AWQ"><img src="https://i.scdn.co/image/ab67616d00004851347dd62ccfaeebd7556133bc" width="64" height="64" alt="Album artwork for 我的歌声里 (You Exist In My Song)" /></a></td><td><a href="https://open.spotify.com/track/3v2HEpwVgra20Iy6kZ9AWQ">我的歌声里 (You Exist In My Song)</a><br>Wanting</td></tr>
 </table>
 <!-- SPOTIFY:END -->
