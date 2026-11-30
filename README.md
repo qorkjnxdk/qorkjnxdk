@@ -113,6 +113,10 @@
 ### Listening To
 
 <table>
-<tr><td><a href="https://open.spotify.com/track/2Dd9EXYXI2NNrLG61OtWQv"><img src="https://i.scdn.co/image/ab67616d000048512023a1b36b009bda06165b9a" width="64" height="64" alt="Album artwork for 手放開" /></a></td><td><a href="https://open.spotify.com/track/2Dd9EXYXI2NNrLG61OtWQv">手放開</a><br>Sam Lee</td></tr>
+<tr><td>01</td><td><a href="https://open.spotify.com/track/7mP4bBFQgt6B3sJfqkIzt2"><img src="https://i.scdn.co/image/ab67616d00004851f2598492ec9212f4dc3dab29" width="48" height="48" alt="Album artwork for 夜空中最亮的星" /></a></td><td><a href="https://open.spotify.com/track/7mP4bBFQgt6B3sJfqkIzt2">夜空中最亮的星</a><br>逃跑计划EscapePlan</td></tr>
+<tr><td>02</td><td><a href="https://open.spotify.com/track/6yh3aP8HuImur7v8p1P8fz"><img src="https://i.scdn.co/image/ab67616d00004851e82c5ef367a634205161cb93" width="48" height="48" alt="Album artwork for 起風了 (電視劇《加油, 你是最棒的》主題曲)" /></a></td><td><a href="https://open.spotify.com/track/6yh3aP8HuImur7v8p1P8fz">起風了 (電視劇《加油, 你是最棒的》主題曲)</a><br>吳青峰</td></tr>
+<tr><td>03</td><td><a href="https://open.spotify.com/track/1ZeVIrCWzEmsJexkrgvjFv"><img src="https://i.scdn.co/image/ab67616d00004851a3ce9a779e12c842f77ad60e" width="48" height="48" alt="Album artwork for 小幸運" /></a></td><td><a href="https://open.spotify.com/track/1ZeVIrCWzEmsJexkrgvjFv">小幸運</a><br>Hebe Tien</td></tr>
+<tr><td>04</td><td><a href="https://open.spotify.com/track/6WOwRdX67b4VKujGIal4tK"><img src="https://i.scdn.co/image/ab67616d000048513326073c82569d68cee6bd60" width="48" height="48" alt="Album artwork for 因為愛情" /></a></td><td><a href="https://open.spotify.com/track/6WOwRdX67b4VKujGIal4tK">因為愛情</a><br>Eason Chan, Faye Wong</td></tr>
+<tr><td>05</td><td><a href="https://open.spotify.com/track/2IA8qmHfpSYyvYpHezf4dx"><img src="https://i.scdn.co/image/ab67616d000048517d338f16ee1a2ae316bd15c1" width="48" height="48" alt="Album artwork for 起風了" /></a></td><td><a href="https://open.spotify.com/track/2IA8qmHfpSYyvYpHezf4dx">起風了</a><br>Zhou Shen</td></tr>
 </table>
 <!-- SPOTIFY:END -->
