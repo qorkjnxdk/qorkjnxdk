@@ -113,6 +113,6 @@
 ### Listening To
 
 <table>
-<tr><td><a href="https://open.spotify.com/track/3v2HEpwVgra20Iy6kZ9AWQ"><img src="https://i.scdn.co/image/ab67616d00004851347dd62ccfaeebd7556133bc" width="64" height="64" alt="Album artwork for 我的歌声里 (You Exist In My Song)" /></a></td><td><a href="https://open.spotify.com/track/3v2HEpwVgra20Iy6kZ9AWQ">我的歌声里 (You Exist In My Song)</a><br>Wanting</td></tr>
+<tr><td><a href="https://open.spotify.com/track/2Dd9EXYXI2NNrLG61OtWQv"><img src="https://i.scdn.co/image/ab67616d000048512023a1b36b009bda06165b9a" width="64" height="64" alt="Album artwork for 手放開" /></a></td><td><a href="https://open.spotify.com/track/2Dd9EXYXI2NNrLG61OtWQv">手放開</a><br>Sam Lee</td></tr>
 </table>
 <!-- SPOTIFY:END -->
