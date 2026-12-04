@@ -113,10 +113,6 @@
 ### Listening To
 
 <table>
-<tr><td>01</td><td><a href="https://open.spotify.com/track/2gSVKxPDww9Eep5rdvtdem"><img src="https://i.scdn.co/image/ab67616d000048514a31b146c7cf07705d912efe" width="48" height="48" alt="Album artwork for My Way" /></a></td><td><a href="https://open.spotify.com/track/2gSVKxPDww9Eep5rdvtdem">My Way</a><br>Limp Bizkit</td></tr>
-<tr><td>02</td><td><a href="https://open.spotify.com/track/5UWwZ5lm5PKu6eKsHAGxOk"><img src="https://i.scdn.co/image/ab67616d000048514bc9bcdbdc9ac34e37d8b6bb" width="48" height="48" alt="Album artwork for Everlong" /></a></td><td><a href="https://open.spotify.com/track/5UWwZ5lm5PKu6eKsHAGxOk">Everlong</a><br>Foo Fighters</td></tr>
-<tr><td>03</td><td><a href="https://open.spotify.com/track/4xdHI4eFNst0vTZuuKrWjr"><img src="https://i.scdn.co/image/ab67616d000048515124ed45a94033830b320500" width="48" height="48" alt="Album artwork for Black Hole Sun" /></a></td><td><a href="https://open.spotify.com/track/4xdHI4eFNst0vTZuuKrWjr">Black Hole Sun</a><br>Soundgarden</td></tr>
-<tr><td>04</td><td><a href="https://open.spotify.com/track/5dTHtzHFPyi8TlTtzoz1J9"><img src="https://i.scdn.co/image/ab67616d00004851cab7ae4868e9f9ce6bdfdf43" width="48" height="48" alt="Album artwork for Helena" /></a></td><td><a href="https://open.spotify.com/track/5dTHtzHFPyi8TlTtzoz1J9">Helena</a><br>My Chemical Romance</td></tr>
-<tr><td>05</td><td><a href="https://open.spotify.com/track/7CAbF0By0Fpnbiu6Xn5ZF7"><img src="https://i.scdn.co/image/ab67616d000048515149c948fde506624246a684" width="48" height="48" alt="Album artwork for Kingslayer (feat. BABYMETAL)" /></a></td><td><a href="https://open.spotify.com/track/7CAbF0By0Fpnbiu6Xn5ZF7">Kingslayer (feat. BABYMETAL)</a><br>Bring Me The Horizon, BABYMETAL</td></tr>
+<tr><td><a href="https://open.spotify.com/track/0nrRP2bk19rLc0orkWPQk2"><img src="https://i.scdn.co/image/ab67616d00004851e14f11f796cef9f9a82691a7" width="64" height="64" alt="Album artwork for Wake Me Up" /></a></td><td><a href="https://open.spotify.com/track/0nrRP2bk19rLc0orkWPQk2">Wake Me Up</a><br>Avicii</td></tr>
 </table>
 <!-- SPOTIFY:END -->
