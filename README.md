@@ -113,6 +113,10 @@
 ### Listening To
 
 <table>
-<tr><td><a href="https://open.spotify.com/track/0nrRP2bk19rLc0orkWPQk2"><img src="https://i.scdn.co/image/ab67616d00004851e14f11f796cef9f9a82691a7" width="64" height="64" alt="Album artwork for Wake Me Up" /></a></td><td><a href="https://open.spotify.com/track/0nrRP2bk19rLc0orkWPQk2">Wake Me Up</a><br>Avicii</td></tr>
+<tr><td>01</td><td><a href="https://open.spotify.com/track/3bfqkspKABT4pPicm6wC9F"><img src="https://i.scdn.co/image/ab67616d0000485118b8088fe0c3dbf78398b55a" width="48" height="48" alt="Album artwork for Ass Back Home (feat. Neon Hitch)" /></a></td><td><a href="https://open.spotify.com/track/3bfqkspKABT4pPicm6wC9F">Ass Back Home (feat. Neon Hitch)</a><br>Gym Class Heroes, Neon Hitch</td></tr>
+<tr><td>02</td><td><a href="https://open.spotify.com/track/7LR85XLWw2yXqKBSI5brbG"><img src="https://i.scdn.co/image/ab67616d00004851fec1b815bb3c50a64a90fd10" width="48" height="48" alt="Album artwork for Run This Town" /></a></td><td><a href="https://open.spotify.com/track/7LR85XLWw2yXqKBSI5brbG">Run This Town</a><br>JAŸ-Z, Rihanna, Kanye West</td></tr>
+<tr><td>03</td><td><a href="https://open.spotify.com/track/2vB9ME0oZwfTGAUMC71CaT"><img src="https://i.scdn.co/image/ab67616d0000485192b01fe760858d96443e5420" width="48" height="48" alt="Album artwork for Missing Piece" /></a></td><td><a href="https://open.spotify.com/track/2vB9ME0oZwfTGAUMC71CaT">Missing Piece</a><br>Vance Joy</td></tr>
+<tr><td>04</td><td><a href="https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY"><img src="https://i.scdn.co/image/ab67616d0000485194f8b5f85bad2c8affe6cc7d" width="48" height="48" alt="Album artwork for The Reason" /></a></td><td><a href="https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY">The Reason</a><br>Hoobastank</td></tr>
+<tr><td>05</td><td><a href="https://open.spotify.com/track/3NLrRZoMF0Lx6zTlYqeIo4"><img src="https://i.scdn.co/image/ab67616d0000485183c39b0d32eb4a2064e1e228" width="48" height="48" alt="Album artwork for Here Without You" /></a></td><td><a href="https://open.spotify.com/track/3NLrRZoMF0Lx6zTlYqeIo4">Here Without You</a><br>3 Doors Down</td></tr>
 </table>
 <!-- SPOTIFY:END -->
