@@ -113,10 +113,6 @@
 ### Listening To
 
 <table>
-<tr><td>01</td><td><a href="https://open.spotify.com/track/7BKLCZ1jbUBVqRi2FVlTVw"><img src="https://i.scdn.co/image/ab67616d00004851495ce6da9aeb159e94eaa453" width="48" height="48" alt="Album artwork for Closer" /></a></td><td><a href="https://open.spotify.com/track/7BKLCZ1jbUBVqRi2FVlTVw">Closer</a><br>The Chainsmokers, Halsey</td></tr>
-<tr><td>02</td><td><a href="https://open.spotify.com/track/7BqHUALzNBTanL6OvsqmC1"><img src="https://i.scdn.co/image/ab67616d00004851dd0a40eecd4b13e4c59988da" width="48" height="48" alt="Album artwork for Happier" /></a></td><td><a href="https://open.spotify.com/track/7BqHUALzNBTanL6OvsqmC1">Happier</a><br>Marshmello, Bastille</td></tr>
-<tr><td>03</td><td><a href="https://open.spotify.com/track/7oUHzZKNKUTrlU7DYxhQ7v"><img src="https://i.scdn.co/image/ab67616d0000485137677af5b4f23fe9dc8a3c04" width="48" height="48" alt="Album artwork for Maps" /></a></td><td><a href="https://open.spotify.com/track/7oUHzZKNKUTrlU7DYxhQ7v">Maps</a><br>Maroon 5</td></tr>
-<tr><td>04</td><td><a href="https://open.spotify.com/track/1TnUURhehaoMWKAqQtirm6"><img src="https://i.scdn.co/image/ab67616d00004851bd02d63417be256b22bffc28" width="48" height="48" alt="Album artwork for Colors" /></a></td><td><a href="https://open.spotify.com/track/1TnUURhehaoMWKAqQtirm6">Colors</a><br>Halsey</td></tr>
-<tr><td>05</td><td><a href="https://open.spotify.com/track/6Pgkp4qUoTmJIPn7ReaGxL"><img src="https://i.scdn.co/image/ab67616d00004851a26cc58b4d64c2ece3376389" width="48" height="48" alt="Album artwork for Without You (feat. Sandro Cavazza)" /></a></td><td><a href="https://open.spotify.com/track/6Pgkp4qUoTmJIPn7ReaGxL">Without You (feat. Sandro Cavazza)</a><br>Avicii, Sandro Cavazza</td></tr>
+<tr><td><a href="https://open.spotify.com/track/3Cx4yrFaX8CeHwBMReOWXI"><img src="https://i.scdn.co/image/ab67616d00004851ce32b2f1b4b9e2f1c68f84cc" width="64" height="64" alt="Album artwork for We Didn&#x27;t Start the Fire" /></a></td><td><a href="https://open.spotify.com/track/3Cx4yrFaX8CeHwBMReOWXI">We Didn&#x27;t Start the Fire</a><br>Billy Joel</td></tr>
 </table>
 <!-- SPOTIFY:END -->
