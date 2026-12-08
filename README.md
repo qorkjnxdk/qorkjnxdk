@@ -113,6 +113,10 @@
 ### Listening To
 
 <table>
-<tr><td><a href="https://open.spotify.com/track/3Cx4yrFaX8CeHwBMReOWXI"><img src="https://i.scdn.co/image/ab67616d00004851ce32b2f1b4b9e2f1c68f84cc" width="64" height="64" alt="Album artwork for We Didn&#x27;t Start the Fire" /></a></td><td><a href="https://open.spotify.com/track/3Cx4yrFaX8CeHwBMReOWXI">We Didn&#x27;t Start the Fire</a><br>Billy Joel</td></tr>
+<tr><td>01</td><td><a href="https://open.spotify.com/track/6dGnYIeXmHdcikdzNNDMm2"><img src="https://i.scdn.co/image/ab67616d00004851dc30583ba717007b00cceb25" width="48" height="48" alt="Album artwork for Here Comes The Sun - Remastered 2009" /></a></td><td><a href="https://open.spotify.com/track/6dGnYIeXmHdcikdzNNDMm2">Here Comes The Sun - Remastered 2009</a><br>The Beatles</td></tr>
+<tr><td>02</td><td><a href="https://open.spotify.com/track/38zsOOcu31XbbYj9BIPUF1"><img src="https://i.scdn.co/image/ab67616d000048514b292ed7c7360a04d3d6b74a" width="48" height="48" alt="Album artwork for Your Song" /></a></td><td><a href="https://open.spotify.com/track/38zsOOcu31XbbYj9BIPUF1">Your Song</a><br>Elton John</td></tr>
+<tr><td>03</td><td><a href="https://open.spotify.com/track/78WVLOP9pN0G3gRLFy1rAa"><img src="https://i.scdn.co/image/ab67616d00004851d0dcb5ee1892ca91df2b4c69" width="48" height="48" alt="Album artwork for Piano Man" /></a></td><td><a href="https://open.spotify.com/track/78WVLOP9pN0G3gRLFy1rAa">Piano Man</a><br>Billy Joel</td></tr>
+<tr><td>04</td><td><a href="https://open.spotify.com/track/0vLwL4xuJ3s7SeaCdvMqkY"><img src="https://i.scdn.co/image/ab67616d000048518cf86a9be38868f1d73cdb58" width="48" height="48" alt="Album artwork for Call Me" /></a></td><td><a href="https://open.spotify.com/track/0vLwL4xuJ3s7SeaCdvMqkY">Call Me</a><br>Blondie</td></tr>
+<tr><td>05</td><td><a href="https://open.spotify.com/track/6yZv0Nl6BXABbXoPVpfF5y"><img src="https://i.scdn.co/image/ab67616d0000485192d0747a634fcc351c6ac3c2" width="48" height="48" alt="Album artwork for SOS" /></a></td><td><a href="https://open.spotify.com/track/6yZv0Nl6BXABbXoPVpfF5y">SOS</a><br>ABBA</td></tr>
 </table>
 <!-- SPOTIFY:END -->
