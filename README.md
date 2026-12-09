@@ -113,10 +113,6 @@
 ### Listening To
 
 <table>
-<tr><td>01</td><td><a href="https://open.spotify.com/track/6zJRgVg9A2EzkZRRzLx3eB"><img src="https://i.scdn.co/image/ab67616d000048518efe5ce52d5ec7f8d3dcdb28" width="48" height="48" alt="Album artwork for Where the sea sleeps" /></a></td><td><a href="https://open.spotify.com/track/6zJRgVg9A2EzkZRRzLx3eB">Where the sea sleeps</a><br>DAY6 (Even of Day)</td></tr>
-<tr><td>02</td><td><a href="https://open.spotify.com/track/30HClBbNNXeXezYzJzjT6e"><img src="https://i.scdn.co/image/ab67616d00004851877b49fcef4d02bb0bc0adc8" width="48" height="48" alt="Album artwork for Goodbye Winter" /></a></td><td><a href="https://open.spotify.com/track/30HClBbNNXeXezYzJzjT6e">Goodbye Winter</a><br>DAY6</td></tr>
-<tr><td>03</td><td><a href="https://open.spotify.com/track/14GROeHpGT7elxuRYpGkQm"><img src="https://i.scdn.co/image/ab67616d00004851877b49fcef4d02bb0bc0adc8" width="48" height="48" alt="Album artwork for I Would" /></a></td><td><a href="https://open.spotify.com/track/14GROeHpGT7elxuRYpGkQm">I Would</a><br>DAY6</td></tr>
-<tr><td>04</td><td><a href="https://open.spotify.com/track/081NOQjHZSMSnmeZ3rNzyt"><img src="https://i.scdn.co/image/ab67616d00004851a98b928b07177a617b156c88" width="48" height="48" alt="Album artwork for Like a flowing wind" /></a></td><td><a href="https://open.spotify.com/track/081NOQjHZSMSnmeZ3rNzyt">Like a flowing wind</a><br>DAY6</td></tr>
-<tr><td>05</td><td><a href="https://open.spotify.com/track/1o1Nx8wVtBkcpNCC3R5PII"><img src="https://i.scdn.co/image/ab67616d000048513d6d6ca7f761c2df58cb6760" width="48" height="48" alt="Album artwork for I Loved You" /></a></td><td><a href="https://open.spotify.com/track/1o1Nx8wVtBkcpNCC3R5PII">I Loved You</a><br>DAY6</td></tr>
+<tr><td><a href="https://open.spotify.com/track/0dGI1GRr0UAnkPKcWn7QbI"><img src="https://i.scdn.co/image/ab67616d000048518efe5ce52d5ec7f8d3dcdb28" width="64" height="64" alt="Album artwork for Thanks to" /></a></td><td><a href="https://open.spotify.com/track/0dGI1GRr0UAnkPKcWn7QbI">Thanks to</a><br>DAY6 (Even of Day)</td></tr>
 </table>
 <!-- SPOTIFY:END -->
