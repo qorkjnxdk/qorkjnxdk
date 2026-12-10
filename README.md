@@ -113,6 +113,10 @@
 ### Listening To
 
 <table>
-<tr><td><a href="https://open.spotify.com/track/0dGI1GRr0UAnkPKcWn7QbI"><img src="https://i.scdn.co/image/ab67616d000048518efe5ce52d5ec7f8d3dcdb28" width="64" height="64" alt="Album artwork for Thanks to" /></a></td><td><a href="https://open.spotify.com/track/0dGI1GRr0UAnkPKcWn7QbI">Thanks to</a><br>DAY6 (Even of Day)</td></tr>
+<tr><td>01</td><td><a href="https://open.spotify.com/track/2haJxxLdlWpeLb2dTlGZAb"><img src="https://i.scdn.co/image/ab67616d00004851149a568fe2b7349384b943a6" width="48" height="48" alt="Album artwork for The Weekend - MILLI Remix" /></a></td><td><a href="https://open.spotify.com/track/2haJxxLdlWpeLb2dTlGZAb">The Weekend - MILLI Remix</a><br>88rising, BIBI, MILLI</td></tr>
+<tr><td>02</td><td><a href="https://open.spotify.com/track/0c0Gf3FpG1NKKThB434Qbl"><img src="https://i.scdn.co/image/ab67616d00004851b897243a0505c6efc3b62b44" width="48" height="48" alt="Album artwork for Know Me (Feat. DEAN)" /></a></td><td><a href="https://open.spotify.com/track/0c0Gf3FpG1NKKThB434Qbl">Know Me (Feat. DEAN)</a><br>DPR LIVE, DEAN</td></tr>
+<tr><td>03</td><td><a href="https://open.spotify.com/track/0GnydTKmczMoKOEl1D4URI"><img src="https://i.scdn.co/image/ab67616d00004851c90d66b330c5b154976420f0" width="48" height="48" alt="Album artwork for LOVE COUNTDOWN (Feat. Wonstein)" /></a></td><td><a href="https://open.spotify.com/track/0GnydTKmczMoKOEl1D4URI">LOVE COUNTDOWN (Feat. Wonstein)</a><br>NAYEON, Wonstein</td></tr>
+<tr><td>04</td><td><a href="https://open.spotify.com/track/03oh1ttRX7IFz5Xyw5uDLY"><img src="https://i.scdn.co/image/ab67616d00004851b18e371b983a2d931bfe74f3" width="48" height="48" alt="Album artwork for Terminal" /></a></td><td><a href="https://open.spotify.com/track/03oh1ttRX7IFz5Xyw5uDLY">Terminal</a><br>SHAUN</td></tr>
+<tr><td>05</td><td><a href="https://open.spotify.com/track/5ykro6eOSRpNU20nD5ldLQ"><img src="https://i.scdn.co/image/ab67616d0000485189038d75b91d7febb48a1249" width="48" height="48" alt="Album artwork for Stay Beautiful" /></a></td><td><a href="https://open.spotify.com/track/5ykro6eOSRpNU20nD5ldLQ">Stay Beautiful</a><br>JAMIE</td></tr>
 </table>
 <!-- SPOTIFY:END -->
