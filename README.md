@@ -113,10 +113,6 @@
 ### Listening To
 
 <table>
-<tr><td>01</td><td><a href="https://open.spotify.com/track/0PkpRtJqrwuXhbdtJuQm7E"><img src="https://i.scdn.co/image/ab67616d00004851d8ab8d3ddd6b3f1dff0ffb88" width="48" height="48" alt="Album artwork for Photograph" /></a></td><td><a href="https://open.spotify.com/track/0PkpRtJqrwuXhbdtJuQm7E">Photograph</a><br>offonoff</td></tr>
-<tr><td>02</td><td><a href="https://open.spotify.com/track/1iIhGHzzrzqQfuNkFI2qAn"><img src="https://i.scdn.co/image/ab67616d000048515f9608114e13bb4e5e6b0399" width="48" height="48" alt="Album artwork for Any song" /></a></td><td><a href="https://open.spotify.com/track/1iIhGHzzrzqQfuNkFI2qAn">Any song</a><br>ZICO</td></tr>
-<tr><td>03</td><td><a href="https://open.spotify.com/track/0nEsLR5KTySCO9CfyC2yjg"><img src="https://i.scdn.co/image/ab67616d000048518ac536a8b7cdb157509399a7" width="48" height="48" alt="Album artwork for Mood" /></a></td><td><a href="https://open.spotify.com/track/0nEsLR5KTySCO9CfyC2yjg">Mood</a><br>DPR IAN</td></tr>
-<tr><td>04</td><td><a href="https://open.spotify.com/track/37cXQzQaHR7zMk8G360Vke"><img src="https://i.scdn.co/image/ab67616d000048512c00ff3cc9bf4d92f19ebc76" width="48" height="48" alt="Album artwork for Mayday (Feat. Joy)" /></a></td><td><a href="https://open.spotify.com/track/37cXQzQaHR7zMk8G360Vke">Mayday (Feat. Joy)</a><br>Crush, JOY</td></tr>
-<tr><td>05</td><td><a href="https://open.spotify.com/track/2AA1f7utyvXpmtKsEvp5lz"><img src="https://i.scdn.co/image/ab67616d0000485124eb27f095031b1c29bcce20" width="48" height="48" alt="Album artwork for 하루살이" /></a></td><td><a href="https://open.spotify.com/track/2AA1f7utyvXpmtKsEvp5lz">하루살이</a><br>DEAN, SULLI, Rad Museum</td></tr>
+<tr><td><a href="https://open.spotify.com/track/6nzCvAtyADh0wwZEVMoujK"><img src="https://i.scdn.co/image/ab67616d0000485196c6f2356bf9ad60a9fd061f" width="64" height="64" alt="Album artwork for By My Side" /></a></td><td><a href="https://open.spotify.com/track/6nzCvAtyADh0wwZEVMoujK">By My Side</a><br>JUNNY</td></tr>
 </table>
 <!-- SPOTIFY:END -->
