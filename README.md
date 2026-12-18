@@ -113,6 +113,10 @@
 ### Listening To
 
 <table>
-<tr><td><a href="https://open.spotify.com/track/6nzCvAtyADh0wwZEVMoujK"><img src="https://i.scdn.co/image/ab67616d0000485196c6f2356bf9ad60a9fd061f" width="64" height="64" alt="Album artwork for By My Side" /></a></td><td><a href="https://open.spotify.com/track/6nzCvAtyADh0wwZEVMoujK">By My Side</a><br>JUNNY</td></tr>
+<tr><td>01</td><td><a href="https://open.spotify.com/track/13EOWd3mqw2WmG5YtnRXFN"><img src="https://i.scdn.co/image/ab67616d00004851c9703f3cf4473e4dfeff7198" width="48" height="48" alt="Album artwork for Color Drive" /></a></td><td><a href="https://open.spotify.com/track/13EOWd3mqw2WmG5YtnRXFN">Color Drive</a><br>DPR CREAM</td></tr>
+<tr><td>02</td><td><a href="https://open.spotify.com/track/0lSJQip2wVidbu1JfZ4IEQ"><img src="https://i.scdn.co/image/ab67616d0000485159b2cee47926f1d35b285519" width="48" height="48" alt="Album artwork for 비누" /></a></td><td><a href="https://open.spotify.com/track/0lSJQip2wVidbu1JfZ4IEQ">비누</a><br>BIBI</td></tr>
+<tr><td>03</td><td><a href="https://open.spotify.com/track/4MidkNeonif4PcWSjkwOb7"><img src="https://i.scdn.co/image/ab67616d00004851eb743c2304497543c3b8bdd0" width="48" height="48" alt="Album artwork for Don’t" /></a></td><td><a href="https://open.spotify.com/track/4MidkNeonif4PcWSjkwOb7">Don’t</a><br>Loco, HWASA</td></tr>
+<tr><td>04</td><td><a href="https://open.spotify.com/track/245onUPHGD1DYuiacxTuW0"><img src="https://i.scdn.co/image/ab67616d00004851ba84f2821a0c0ff527121229" width="48" height="48" alt="Album artwork for KAZINO" /></a></td><td><a href="https://open.spotify.com/track/245onUPHGD1DYuiacxTuW0">KAZINO</a><br>BIBI</td></tr>
+<tr><td>05</td><td><a href="https://open.spotify.com/track/2jiI8bNSDu7UxTtDCOqh3L"><img src="https://i.scdn.co/image/ab67616d0000485118974569625e8449a5497ef3" width="48" height="48" alt="Album artwork for 21" /></a></td><td><a href="https://open.spotify.com/track/2jiI8bNSDu7UxTtDCOqh3L">21</a><br>DEAN</td></tr>
 </table>
 <!-- SPOTIFY:END -->
