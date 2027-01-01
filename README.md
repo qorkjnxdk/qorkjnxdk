@@ -113,10 +113,6 @@
 ### Listening To
 
 <table>
-<tr><td>01</td><td><a href="https://open.spotify.com/track/5TbzAWWc5eJaANpA9kfGCd"><img src="https://i.scdn.co/image/ab67616d00004851b38d10a0f9eabec693d8f96e" width="48" height="48" alt="Album artwork for Love Me Again" /></a></td><td><a href="https://open.spotify.com/track/5TbzAWWc5eJaANpA9kfGCd">Love Me Again</a><br>John Newman</td></tr>
-<tr><td>02</td><td><a href="https://open.spotify.com/track/2ygMBIctKIAfbEBcT9065L"><img src="https://i.scdn.co/image/ab67616d00004851c6710b4a52539506c30e5354" width="48" height="48" alt="Album artwork for Pump It" /></a></td><td><a href="https://open.spotify.com/track/2ygMBIctKIAfbEBcT9065L">Pump It</a><br>Black Eyed Peas</td></tr>
-<tr><td>03</td><td><a href="https://open.spotify.com/track/69uxyAqqPIsUyTO8txoP2M"><img src="https://i.scdn.co/image/ab67616d000048518ff7c3580d429c8212b9a3b6" width="48" height="48" alt="Album artwork for Adventure of a Lifetime" /></a></td><td><a href="https://open.spotify.com/track/69uxyAqqPIsUyTO8txoP2M">Adventure of a Lifetime</a><br>Coldplay</td></tr>
-<tr><td>04</td><td><a href="https://open.spotify.com/track/22skzmqfdWrjJylampe0kt"><img src="https://i.scdn.co/image/ab67616d000048512a6b364528b128a4a17d100d" width="48" height="48" alt="Album artwork for Can&#x27;t Hold Us (feat. Ray Dalton)" /></a></td><td><a href="https://open.spotify.com/track/22skzmqfdWrjJylampe0kt">Can&#x27;t Hold Us (feat. Ray Dalton)</a><br>Macklemore, Ryan Lewis, Macklemore &amp; Ryan Lewis, Ray Dalton</td></tr>
-<tr><td>05</td><td><a href="https://open.spotify.com/track/4lhqb6JvbHId48OUJGwymk"><img src="https://i.scdn.co/image/ab67616d00004851e14f11f796cef9f9a82691a7" width="48" height="48" alt="Album artwork for Hey Brother" /></a></td><td><a href="https://open.spotify.com/track/4lhqb6JvbHId48OUJGwymk">Hey Brother</a><br>Avicii</td></tr>
+<tr><td><a href="https://open.spotify.com/track/4kTLpAbhuEGHAAdDjOIWaa"><img src="https://i.scdn.co/image/ab67616d00004851713f297a7bdc1d48971062b2" width="64" height="64" alt="Album artwork for Pursuit Of Happiness (Nightmare)" /></a></td><td><a href="https://open.spotify.com/track/4kTLpAbhuEGHAAdDjOIWaa">Pursuit Of Happiness (Nightmare)</a><br>Kid Cudi, MGMT, Ratatat</td></tr>
 </table>
 <!-- SPOTIFY:END -->
