@@ -113,6 +113,10 @@
 ### Listening To
 
 <table>
-<tr><td><a href="https://open.spotify.com/track/4kTLpAbhuEGHAAdDjOIWaa"><img src="https://i.scdn.co/image/ab67616d00004851713f297a7bdc1d48971062b2" width="64" height="64" alt="Album artwork for Pursuit Of Happiness (Nightmare)" /></a></td><td><a href="https://open.spotify.com/track/4kTLpAbhuEGHAAdDjOIWaa">Pursuit Of Happiness (Nightmare)</a><br>Kid Cudi, MGMT, Ratatat</td></tr>
+<tr><td>01</td><td><a href="https://open.spotify.com/track/1Cwsd5xI8CajJz795oy4XF"><img src="https://i.scdn.co/image/ab67616d00004851dfdedd4553b40bbaab342dae" width="48" height="48" alt="Album artwork for You Get What You Give" /></a></td><td><a href="https://open.spotify.com/track/1Cwsd5xI8CajJz795oy4XF">You Get What You Give</a><br>New Radicals</td></tr>
+<tr><td>02</td><td><a href="https://open.spotify.com/track/6PwjJ58I4t7Mae9xfZ9l9v"><img src="https://i.scdn.co/image/ab67616d00004851ccdddd46119a4ff53eaf1f5d" width="48" height="48" alt="Album artwork for Somebody Told Me" /></a></td><td><a href="https://open.spotify.com/track/6PwjJ58I4t7Mae9xfZ9l9v">Somebody Told Me</a><br>The Killers</td></tr>
+<tr><td>03</td><td><a href="https://open.spotify.com/track/4kTLpAbhuEGHAAdDjOIWaa"><img src="https://i.scdn.co/image/ab67616d00004851713f297a7bdc1d48971062b2" width="48" height="48" alt="Album artwork for Pursuit Of Happiness (Nightmare)" /></a></td><td><a href="https://open.spotify.com/track/4kTLpAbhuEGHAAdDjOIWaa">Pursuit Of Happiness (Nightmare)</a><br>Kid Cudi, MGMT, Ratatat</td></tr>
+<tr><td>04</td><td><a href="https://open.spotify.com/track/6nek1Nin9q48AVZcWs9e9D"><img src="https://i.scdn.co/image/ab67616d00004851de0cd11d7b31c3bd1fd5983d" width="48" height="48" alt="Album artwork for Paradise" /></a></td><td><a href="https://open.spotify.com/track/6nek1Nin9q48AVZcWs9e9D">Paradise</a><br>Coldplay</td></tr>
+<tr><td>05</td><td><a href="https://open.spotify.com/track/213x4gsFDm04hSqIUkg88w"><img src="https://i.scdn.co/image/ab67616d00004851407bd04707c463bbb3410737" width="48" height="48" alt="Album artwork for On Top Of The World" /></a></td><td><a href="https://open.spotify.com/track/213x4gsFDm04hSqIUkg88w">On Top Of The World</a><br>Imagine Dragons</td></tr>
 </table>
 <!-- SPOTIFY:END -->
